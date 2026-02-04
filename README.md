@@ -1,16 +1,63 @@
-# React + Vite
+# StudyFlow - The New Standard for Study
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![StudyFlow Hero](/public/asset/dashboard.png)
 
-Currently, two official plugins are available:
+A high-performance, interactive landing page for StudyFlow extension, built with React, Tailwind CSS, and Three.js.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- **3D Interactive Globe**: Real-time rotating earth visualization using Three.js and React Three Fiber.
+- **Glassmorphism UI**: Modern, sleek glass card designs.
+- **Sparkles & Animations**: Dynamic particle effects and smooth scroll reveals.
+- **Sticky Scroll**: Apple-style presentation sections.
+- **Responsive Design**: Fully optimized for all device sizes.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
+1. **Install Dependencies**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+   ```bash
+   npm install
+   ```
+
+2. **Run Development Server**
+
+   ```bash
+   npm run dev
+   ```
+
+3. **Build for Production**
+
+   ```bash
+   npm run build
+   ```
+
+4. **Deploy to GitHub Pages**
+   ```bash
+   npm run deploy
+   ```
+
+## 🛠️ Tech Stack
+
+- **Framework**: [React](https://reactjs.org/) + [Vite](https://vitejs.dev/)
+- **Styling**: [Tailwind CSS](https://tailwindcss.com/)
+- **3D Graphics**: [Three.js](https://threejs.org/) + [React Three Fiber](https://docs.pmnd.rs/react-three-fiber)
+- **Deployment**: GitHub Pages
+
+## 📦 Project Structure
+
+```
+src/
+├── components/
+│   ├── ui/           # Reusable UI (Globe, Sparkles, GlassCard)
+│   ├── Hero.jsx      # Main landing section
+│   ├── Navbar.jsx    # Navigation
+│   ├── Features.jsx  # Bento grid features
+│   └── ...
+├── App.jsx           # Main application entry
+└── index.css         # Tailwind & custom styles
+```
+
+---
+
+&copy; 2026 Study Flow.
